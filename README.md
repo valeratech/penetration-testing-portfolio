@@ -74,7 +74,7 @@ penetration-testing-portfolio/
 
 | Platform      | Target  | OS    | Difficulty | Status      |
 | ------------- | ------- | ----- | ---------- | ----------- |
-| Hack The Box  | Nibbles | Linux | Easy       | In progress |
+| Hack The Box  | Nibbles | Linux | Easy       | Complete    |
 
 *Additional platforms (e.g. offensive labs, vulnerable web applications, Active Directory
 exercises) may be added over time under the same retired-/authorized-only policy.*
